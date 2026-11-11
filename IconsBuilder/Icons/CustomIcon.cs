@@ -22,7 +22,7 @@ public class CustomIcon : BaseIcon
             Hidden = () => false;
 
         Text = customIconSettings.DisplayString;
-        TextColor = customIconSettings.TextColor.Value.ToSystem();
+        TextColor = customIconSettings.TextColor.Value;
 
         MainTexture = new HudTexture("Icons.png")
         {
